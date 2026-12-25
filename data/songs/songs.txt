@@ -1,0 +1,504 @@
+[song]
+Name = Redemption for the Innocent
+Artist = All Out War
+Album = For Those Who Were Crucified
+Year = 1998
+Genre = Metal
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name = Screw Loose
+Artist = Alli Mauzey
+Album = Cry-Baby: The Musical (Original Studio Cast Recording)
+Year = 2015
+Genre = Inspirational
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name = Home
+Artist = The Chipmunks & The Chipettes
+Album = Alvin and the Chipmunks: The Road Chip (Original Motion Picture Soundtrack)
+Year = 2015
+Genre = Pop/Dance/Electronic
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name = Bangin in Your Stereo
+Artist = Massive Wagons
+Album = House of Noise
+Year = 2020
+Genre = Rock
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name = Acid Burns
+Artist = Worshipper
+Album = One Way Trip
+Year = 2024
+Genre = Rock
+Charter = Tay
+
+Diff_Band = 
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name = Around the World (La La La La La) [Nightcore Rock Version]
+Artist = Kenke
+Album = Single
+Year = 2026
+Genre = Pop/Dance/Electronic
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name = UNEMPLOYED (with Yuno Miles)
+Artist = Crispy Concords
+Album = CONCORD
+Year = 2026
+Genre = Hip-Hop/Rap
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name = A$$a$$In
+Artist = Beauty School Dropout
+Album = We Made Plans & God Laughed
+Year = 2022
+Genre = Pop-Rock
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name = 
+Artist =
+Album =
+Year =
+Genre =
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter = Tay
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys =
+Diff_Real_Guitar =
+Diff_Real_Bass =
+Diff_Real_Keys =
+---
