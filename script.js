@@ -4,16 +4,14 @@ let sortDirection = 1;
 let lastSortType = null;
 
 const GITHUB_USER = "IcedYukino";
-const GITHUB_REPO = "FiveFretHD";
-const UPDATES_FOLDER = "updates";
-const INBOX_STORAGE_KEY = "ffhd_seen_updates";
+const GITHUB_REPO = "Tays-Customs";
+const UPDATES_FOLDER = null;
+const INBOX_STORAGE_KEY = null;
 let inboxFiles = [];
 let activeInboxFilename = null;
 
 const DATA_SUBFOLDERS = [
-    "rb1", "rb1dlc", "rb2", "rb2dlc", "rbn1",
-    "acdc", "tbrb", "tbrbdlc", "lrb", "rb3", "rb3dlc",
-    "rbn2", "rbb", "rb4", "rb4dlc", "rbr", "fnfestival", "stagetour"
+    "songs"
 ];
 
 const SONGS_TXT_FILENAME = "songs.txt";
@@ -21,24 +19,7 @@ const ALBUM_ART_DIR = "./assets/album";
 const FALLBACK_COVER_URL = "./assets/album/null.png";
 
 const SOURCE_NAMES = {
-    "rb1": "Rock Band",
-    "rb1dlc": "Rock Band DLC",
-    "rb2": "Rock Band 2",
-    "rb2dlc": "Rock Band 2 DLC",
-    "acdc": "AC/DC LIVE: Rock Band",
-    "rbn1": "Rock Band Network 1.0",
-    "tbrb": "The Beatles: Rock Band",
-    "tbrbdlc": "The Beatles: Rock Band DLC",
-    "lrb": "LEGO Rock Band",
-    "rb3": "Rock Band 3",
-    "rb3dlc": "Rock Band 3 DLC",
-    "rbn2": "Rock Band Network 2.0",
-    "rbb": "Rock Band Blitz",
-    "rb4": "Rock Band 4",
-    "rb4dlc": "Rock Band 4 DLC",
-    "rbr": "Rock Band Rivals",
-    "fnfestival": "Fortnite Festival",
-    "stagetour": "Stage Tour"
+    "songs": "Tay's Customs",
 };
 
 const RATING_NAMES = {
