@@ -10,7 +10,7 @@
 <body>
 <header class="header">
 <div class="header-left">
-<img src="assets/logo.png" class="logo" alt="FFHD logo">
+<img src="assets/logo.png" class="logo" alt="Five Fret logo">
 <div class="title-group">
 <p class="subtitle">Ignore the mess...</p>
 </div>
@@ -27,30 +27,6 @@
 <button type="button" data-sort="genre">Genre</button>
 </div>
 </div>
-<div class="tabs">
-<button class="tab active" type="button" data-tab="all">All</button>
-<button class="tab" type="button" data-tab="rb1"><img src="assets/rb1.png" alt="Rock Band"></button>
-<button class="tab" type="button" data-tab="rb1dlc"><img src="assets/rb1dlc.png" alt="Rock Band DLC"></button>
-<button class="tab" type="button" data-tab="rb2"><img src="assets/rb2.png" alt="Rock Band 2"></button>
-<button class="tab" type="button" data-tab="rb2dlc"><img src="assets/rb2dlc.png" alt="Rock Band 2 DLC"></button>
-<button class="tab" type="button" data-tab="acdc"><img src="assets/acdc.png" alt="AC/DC Live: Rock Band"></button>
-<button class="tab" type="button" data-tab="rbn1"><img src="assets/rbn1.png" alt="Rock Band Network 1.0"></button>
-<button class="tab" type="button" data-tab="tbrb"><img src="assets/tbrb.png" alt="The Beatles: Rock Band"></button>
-<button class="tab" type="button" data-tab="tbrbdlc"><img src="assets/tbrbdlc.png" alt="The Beatles: Rock Band DLC"></button>
-<button class="tab" type="button" data-tab="lrb"><img src="assets/lrb.png" alt="LEGO Rock Band"></button>
-<button class="tab" type="button" data-tab="rb3"><img src="assets/rb3.png" alt="Rock Band 3"></button>
-<button class="tab" type="button" data-tab="rb3dlc"><img src="assets/rb3dlc.png" alt="Rock Band 3 DLC"></button>
-<button class="tab" type="button" data-tab="rbn2"><img src="assets/rbn2.png" alt="Rock Band Network 2.0"></button>
-<button class="tab" type="button" data-tab="rbb"><img src="assets/rbb.png" alt="Rock Band Blitz"></button>
-<button class="tab" type="button" data-tab="rb4"><img src="assets/rb4.png" alt="Rock Band 4"></button>
-<button class="tab" type="button" data-tab="rb4dlc"><img src="assets/rb4dlc.png" alt="Rock Band 4 DLC"></button>
-<button class="tab" type="button" data-tab="rbr"><img src="assets/rbr.png" alt="Rock Band Rivals"></button>
-<button class="tab" type="button" data-tab="fnfestival"><img src="assets/fnfestival.png" alt="Fortnite Festival"></button>
-<button class="tab inbox-tab" type="button" data-tab="inbox" id="inbox-tab">
-  Inbox
-  <span id="inbox-badge" class="notification-badge hidden"></span>
-</button>
-</div>
 </div>
 <div class="header-right">
 <p id="song-count"></p>
@@ -58,21 +34,6 @@
 </header>
 <main>
 <div id="song-grid" class="song-grid"></div>
-<div id="inbox-view" class="inbox-container hidden">
-  <div class="inbox-sidebar">
-    <div class="inbox-sidebar-header">
-      <h3>Updates</h3>
-      <button id="mark-all-read" type="button">Mark all read</button>
-    </div>
-    <ul id="inbox-list" class="inbox-list">
-      <li class="inbox-empty">Loading updates...</li>
-    </ul>
-  </div>
-  <div class="inbox-viewer">
-    <h2 id="inbox-msg-title">Inbox</h2>
-    <pre id="inbox-msg-body">Pretty cool eh? Keep track of updates and more here.</pre>
-  </div>
-</div>
 </main>
 <footer>
 <p>This project is not affiliated with Harmonix.</p>
@@ -105,7 +66,6 @@
 </div>
 <div class="info-right">
 <div class="info-section"><div class="info-label">GENRE</div><div id="info-genre" class="info-value"></div></div>
-<div class="info-section"><div class="info-label">SOURCE</div><div id="info-source" class="info-value"></div></div>
 <div class="info-section"><div class="info-label">SONG RATING</div><div id="info-rating" class="info-value"></div></div>
 <div class="info-section"><div class="info-label">RELEASE</div><div id="info-release" class="info-value"></div></div>
 <div class="info-section"><div class="info-label">CHARTER</div><div id="info-charter" class="info-value harmonix-charter">Harmonix</div></div>
